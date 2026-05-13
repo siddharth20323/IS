@@ -1,0 +1,44 @@
+  nmap <target_ip>    nmap 192.168.1.1
+   nmap google.com
+   nmap -sV <target_ip>
+   nmap -O <target_ip>
+
+   nmap scanme.nmap.org
+   Starting Nmap
+
+Nmap scan report for scanme.nmap.org
+Host is up
+
+PORT     STATE SERVICE
+22/tcp   open  ssh
+80/tcp   open  http
+443/tcp  open  https
+
+nmap -O scanme.nmap.org
+
+Part B: Using Zenmap
+Steps / Procedure
+1. Open Zenmap
+Launch the Zenmap application.
+2. Enter Target Address
+Type the target IP address or domain name in the target field.
+3. Select Scan Profile
+Choose a scan type such as:
+Intense Scan
+Quick Scan
+Regular Scan
+4. Start the Scan
+Click on the Scan button.
+5. Observe Scan Output
+Zenmap displays:
+Open ports
+Host details
+Topology map
+Scan summary
+
+Observation
+Scan Type	       Purpose	                    Observation
+Basic Scan	        Detect open ports	        Found active ports
+Service Scan (-sV)	Detect service versions	    Displayed service details
+OS Detection (-O)	Identify operating system	Estimated target OS
+Zenmap Intense Scan	Detailed analysis	        Displayed detailed network information

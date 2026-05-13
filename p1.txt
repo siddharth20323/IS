@@ -1,0 +1,10 @@
+ping- ping google.com
+ipconfig
+ifconfig
+tracert- tracert google.com
+arp-arp -a
+This displays the ARP table, which contains IP-to-MAC address mappings of devices on the local networ
+netstat--netstat -an
+
+whois- whois google.com
+It provides domain registration details such as registrar, registration date, and owner-related information.

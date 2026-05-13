@@ -1,0 +1,62 @@
+Open Burp Suite
+Select:
+Temporary Project
+Click:
+Start Burp
+
+2.
+Configure Browser Proxy Settings
+
+Open browser network/proxy settings.
+
+Set manual proxy configuration:
+
+Setting	Value
+IP Address	127.0.0.1
+Port	8080
+
+Save settings.
+
+3.
+Enable Intercept
+
+In Burp Suite:
+
+Proxy → Intercept
+
+Turn:
+
+Intercept is ON
+
+Capture a Request
+
+Open any website in the browser.
+
+Burp Suite captures the HTTP request before it reaches the server.
+
+Example intercepted request:
+
+GET /index.html HTTP/1.1
+Host: example.com
+User-Agent: Mozilla/5.0
+
+4.
+User-Agent: Mozilla/5.0
+User-Agent: CustomBrowser
+
+5.Forward the Request
+
+Click:
+
+Forward
+6.
+Observe the Response
+
+Analyze the response in:
+
+HTTP History
+Activity	Observation
+Proxy Configuration	Browser traffic routed through Burp Suite
+Request Interception	HTTP requests captured successfully
+Message Modification	Parameters and headers modified
+Response Analysis	Server responses observed successfully
